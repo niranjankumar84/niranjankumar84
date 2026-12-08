@@ -1,120 +1,178 @@
-# 👋 Hi, I'm Niranjan Kumar
 
-### 💻 Software Engineer | AI-Driven Development
+<div align="center">
 
-I'm a BCA student at **Birla Institute of Technology, Mesra**, passionate about building software solutions and exploring Artificial Intelligence.
+# 👋 Hey, I'm Niranjan Kumar
 
-I enjoy solving problems, learning new technologies, developing real-world projects, and continuously improving my engineering skills.
+### `Software Engineer` · `AI-Driven Development` · `Problem Solver`
 
-- 🎓 **Education:** BCA — Birla Institute of Technology, Mesra (2024–2027)
-- 🌱 **Currently learning:** Data Structures & Algorithms, AI/ML, Backend Development
-- 💡 **Interested in:** Software Engineering, Machine Learning and Generative AI
-- 🎯 **Career goal:** Become a skilled Software Engineer specializing in AI-driven development.
-- 📍 **Location:** Ranchi, Jharkhand, India
+**Building ideas into real-world software. Exploring the future with AI.**
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Passionate+about+Software+Engineering;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
 
-## 🚀 Technical Skills
-
-**Programming Languages**
-
-Python · Java · C · JavaScript
-
-**Frontend Development**
-
-HTML · CSS · React · Streamlit
-
-**Backend Development**
-
-FastAPI · Django
-
-**AI / Machine Learning**
-
-Machine Learning · Scikit-learn · NumPy · Pandas · Generative AI · RAG · BERT · NLP
-
-**Databases**
-
-SQL · MongoDB · ChromaDB
-
-**Tools & Technologies**
-
-Git · GitHub · VS Code · Jupyter Notebook
-
-**Computer Science Fundamentals**
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
+</div>
 
 ---
 
-## 🛠️ Featured Projects
+## 🧑‍💻 About Me
 
-### 1. AI-Powered Gym Trainer with Voice Coach Assistant
+```python
+class NiranjanKumar:
+    def __init__(self):
+        self.role = "Software Engineer"
+        self.education = "BCA @ BIT Mesra"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Backend Development",
+            "Software Engineering"
+        ]
+        self.currently_learning = [
+            "Data Structures & Algorithms",
+            "AI/ML",
+            "Backend Development"
+        ]
+        self.goal = "Build impactful technology"
 
-A computer-vision-based fitness application that uses real-time pose estimation to track exercises and provide voice-based coaching.
+    def introduce(self):
+        return "Always learning. Always building."
+```
 
-**Technologies:** Python, Streamlit, Computer Vision, MediaPipe
+I'm a BCA student at **Birla Institute of Technology, Mesra (2024–2027)**, passionate about technology, problem-solving and building practical software applications.
 
-[GitHub Repository](https://github.com/niranjankumar84/AI-REALTIME-GYM-COACH-Copy)
+I enjoy exploring how software works behind the scenes, experimenting with AI technologies and turning ideas into working projects.
 
-### 2. ATS Resume Scorer
+- 🎓 BCA Student — BIT Mesra
+- 🧠 Interested in AI, ML, Generative AI and Software Engineering
+- ⚙️ Exploring backend development and scalable applications
+- 🚀 Building projects and learning through practical implementation
+- 🎤 Improving communication and public-speaking skills
+- 📍 Ranchi, Jharkhand, India
 
-An AI-powered resume evaluation application that uses NLP and BERT to analyze resumes and compare them against job descriptions.
+---
 
-**Technologies:** Python, Streamlit, BERT, FastAPI
+## ⚡ Technology Stack
 
-### 3. LexAI-India — Your Personal Legal Assistant
+### Programming Languages
 
-An AI-powered legal assistance project focused on Indian law, legal information retrieval and document analysis.
+<p><img src="https://skillicons.dev/icons?i=python,java,c,js" /></p>
 
-**Technologies:** Python, FastAPI, Gemini API, ChromaDB, RAG, Sentence Transformers
+### Frontend Development
+
+<p><img src="https://skillicons.dev/icons?i=html,css,react,tailwind" /></p>
+
+### Backend Development
+
+<p><img src="https://skillicons.dev/icons?i=fastapi,django" /></p>
+
+### AI / Machine Learning
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![BERT](https://img.shields.io/badge/BERT-NLP-blueviolet?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Generative_AI-00AFCB?style=for-the-badge)
+
+### Databases & Tools
+
+<p><img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,anaconda" /></p>
+
+**Additional technologies:** SQL · ChromaDB · Jupyter Notebook · Sentence Transformers
+
+---
+
+## 🚀 Featured Projects
+
+### 🏋️ 01. AI-Powered Gym Trainer with Voice Coach Assistant
+
+**Real-time fitness tracking with computer vision and voice-based coaching.**
+
+**Tech Stack:** Python · Streamlit · Computer Vision · MediaPipe
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84/AI-REALTIME-GYM-COACH-Copy)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://ai-realtime-gym-coach-copy.netlify.app/)
+
+---
+
+### 📄 02. ATS Resume Scorer
+
+**An AI-powered resume evaluation application using BERT and NLP to compare resumes with job descriptions.**
+
+**Tech Stack:** Python · Streamlit · BERT · FastAPI
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84/ATS_SCORER)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://atsscorer-59jufgyensmzmyzohekajh.streamlit.app/)
+
+---
+
+### ⚖️ 03. LexAI-India — Your Personal Legal Assistant
+
+**An AI-powered legal assistance project focused on Indian law, legal information retrieval and document analysis.**
+
+**Tech Stack:** Python · FastAPI · Gemini API · ChromaDB · RAG · Sentence Transformers
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RohanKumar0095/LexAI)
 
 ---
 
 ## 🎓 Education
 
-| Qualification    | Institution | Result |
-| ---------------- | ----------- | ------ |
-| Class XII (2024) | JAC Board   | 84.4%  |
-| Class X (2022)   | JAC Board   | 94%    |
+| Qualification | Institution | Result |
+|---|---|---|
+| Class XII (2024) | JAC Board | 84.4% |
+| Class X (2022) | JAC Board | 94% |
+
+**Currently pursuing:** BCA at Birla Institute of Technology, Mesra (2024–2027).
 
 ---
 
-## 📜 Certifications
+## 🏆 Certifications
 
-- AI/ML — Apna College (2026)
-- Data Structures & Algorithms — Apna College (2025)
-
----
-
-## 📈 My Learning Journey
-
-I'm continuously working to strengthen my technical foundation.
-
-- Data Structures & Algorithms
-- Artificial Intelligence and Machine Learning
-- Generative AI and NLP
-- Backend and Frontend Development
-- Problem Solving and Software Engineering
+- 🏅 AI/ML — Apna College (2026)
+- 🏅 Data Structures & Algorithms — Apna College (2025)
 
 ---
 
-## 🌟 Beyond Technology
+## 📊 GitHub Analytics
 
-- Public Speaking and Communication
-- Problem Solving
-- Exploring Emerging Technologies
-- Continuous Learning
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=niranjankumar84&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niranjankumar84&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=niranjankumar84&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🌱 Beyond Code
 
-- 📧 Email: [kumarniranjan84096@gmail.com](mailto\:kumarniranjan84096@gmail.com)
-- 💻 GitHub: [@niranjankumar84](https://github.com/niranjankumar84)
-- 🌐 Portfolio: Coming soon
+I believe technical skills are only one part of becoming a good engineer.
+
+- 🎤 Public Speaking & Communication
+- 🧩 Problem Solving
+- 🔍 Exploring Emerging Technologies
+- 📚 Continuous Learning
 
 ---
 
-⭐ *Learning, building, improving — one project at a time.*
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarniranjan84096@gmail.com)
+
+**Open to learning, collaboration and exciting opportunities.**
+
+### 💡 "The best way to predict the future is to build it."
+
+⭐ Thanks for visiting my profile!
+
+</div>
+
