@@ -1,240 +1,30 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00D9FF&height=140&section=header" alt="" />
-
-# 👋 Hey, I'm Niranjan Kumar
-
-### `Software Engineer` · `AI-Driven Development` · `Problem Solver`
-
-**Building ideas into real-world software. Exploring the future with AI.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Passionate+about+Software+Engineering;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjan-kumar84/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/this_is_niranjans/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarniranjan84096@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=niranjankumar84&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-```python
-class NiranjanKumar:
-    def __init__(self):
-        self.role = "Software Engineer"
-        self.education = "BCA @ BIT Mesra"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Backend Development",
-            "Software Engineering"
-        ]
-        self.currently_learning = [
-            "Data Structures & Algorithms",
-            "AI/ML",
-            "Backend Development"
-        ]
-        self.goal = "Build impactful technology"
-
-    def introduce(self):
-        return "Always learning. Always building."
-```
-
-I'm a BCA student at **Birla Institute of Technology, Mesra (2024–2027)**, passionate about technology, problem-solving and building practical software applications.
-
-I enjoy exploring how software works behind the scenes, experimenting with AI technologies and turning ideas into working projects.
-
-- 🎓 **Education:** BCA Student — BIT Mesra
-- 🧠 **Interests:** AI, ML, Generative AI and Software Engineering
-- ⚙️ **Exploring:** Backend development and scalable applications
-- 🚀 **Building:** Projects and learning through practical implementation
-- 🎤 **Personal Development:** Communication and public-speaking skills
-- 📍 **Location:** Ranchi, Jharkhand, India
-
----
-
-## ⚡ Technology Stack
-
-### 💻 Programming Languages
-
-<p><img src="https://skillicons.dev/icons?i=python,java,c,js" alt="Python, Java, C, JavaScript" /></p>
-
-### 🎨 Frontend Development
-
-<p><img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind" /></p>
-
-**Additional:** Streamlit
-
-### ⚙️ Backend Development
-
-<p><img src="https://skillicons.dev/icons?i=fastapi,django" alt="FastAPI, Django" /></p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/BERT-NLP-blueviolet?style=for-the-badge" alt="BERT NLP" />
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" alt="Generative AI" />
-<img src="https://img.shields.io/badge/RAG-00AFCB?style=for-the-badge" alt="RAG" />
-</p>
-
-### 🗄️ Databases
-
-<p><img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB" /></p>
-
-**Additional:** SQL · ChromaDB
-
-### 🛠️ Tools & Technologies
-
-<p><img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code, Anaconda" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" /></p>
-
-**Additional:** Sentence Transformers
-
-### 📚 Computer Science Fundamentals
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-### 🏋️ 01. AI-Powered Gym Trainer with Voice Coach Assistant
-
-**Turning computer vision into an interactive fitness experience.**
-
-A computer-vision-based fitness application that uses real-time pose estimation to track exercises and provide voice-based coaching.
-
-**Tech Stack:** Python · Streamlit · Computer Vision · MediaPipe
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84/AI-REALTIME-GYM-COACH-Copy)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://ai-realtime-gym-coach-copy.netlify.app/)
-
----
-
-### 📄 02. ATS Resume Scorer
-
-**Making resume evaluation smarter with NLP and BERT.**
-
-An AI-powered resume evaluation application that uses NLP and BERT to analyze resumes and compare them against job descriptions.
-
-**Tech Stack:** Python · Streamlit · BERT · FastAPI
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84/ATS_SCORER)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://atsscorer-59jufgyensmzmyzohekajh.streamlit.app/)
-
----
-
-### ⚖️ 03. LexAI-India — Your Personal Legal Assistant
-
-**Exploring AI-powered access to Indian legal information.**
-
-An AI-powered legal assistance project focused on Indian law, legal information retrieval and document analysis.
-
-**Tech Stack:** Python · FastAPI · Gemini API · ChromaDB · RAG · Sentence Transformers
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RohanKumar0095/LexAI)
-
-</div>
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Result |
-|:---|:---|:---:|
-| Class XII (2024) | JAC Board | 84.4% |
-| Class X (2022) | JAC Board | 94% |
-
-**Currently pursuing:** BCA at Birla Institute of Technology, Mesra (2024–2027).
-
----
-
-## 🏆 Certifications
-
-- 🏅 AI/ML — Apna College (2026)
-- 🏅 Data Structures & Algorithms — Apna College (2025)
-
----
-
-## 📈 My Learning Journey
-
-I'm continuously working to strengthen my technical foundation and become a better engineer.
-
-- 🧩 Data Structures & Algorithms
-- 🤖 Artificial Intelligence and Machine Learning
-- 🧠 Generative AI and NLP
-- ⚙️ Backend and Frontend Development
-- 💡 Problem Solving and Software Engineering
-
-```mermaid
-timeline
-    2022 : Class X, 94%
-    2024 : Class XII, 84.4%
-         : Started BCA
-    2025 : DSA certification
-    2026 : AI/ML certification
-    2027 : BCA graduation (expected)
-```
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=niranjankumar84&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niranjankumar84&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=niranjankumar84&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
-
----
-
-## 🌱 Beyond Code
-
-I believe technical skills are only one part of becoming a good engineer.
-
-- 🎤 Public Speaking & Communication
-- 🧩 Problem Solving
-- 🔍 Exploring Emerging Technologies
-- 📚 Continuous Learning
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-**Let's connect, collaborate and build something meaningful!**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjan-kumar84/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/this_is_niranjans/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarniranjan84096@gmail.com)
-
-🌐 **Portfolio:** Coming soon
-
-**Open to learning, collaboration and exciting opportunities.**
-
-### 💡 "The best way to predict the future is to build it."
-
-⭐ Thanks for visiting my profile!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:2C5364,100:0F2027&height=100&section=footer" alt="" />
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Consolas, Menlo, monospace" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+.l{opacity:0;animation:show .1s forwards}
+.a{animation-delay:.4s}.b{animation-delay:1.4s}.c{animation-delay:2.4s}.d{animation-delay:3.4s}.e{animation-delay:4.4s}
+@keyframes show{to{opacity:1}}
+.scan{animation:scan 3s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translateY(220px)}}
+.arm{transform-origin:720px 135px;animation:lift 1.2s ease-in-out infinite alternate}
+.arm2{transform-origin:720px 135px;animation:lift2 1.2s ease-in-out infinite alternate}
+@keyframes lift{from{transform:rotate(-35deg)}to{transform:rotate(40deg)}}
+@keyframes lift2{from{transform:rotate(35deg)}to{transform:rotate(-40deg)}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{opacity:1}}
+</style>
+<rect width="900" height="340" rx="18" fill="#0b1426"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="40" y="82" fill="#7f9bc4" font-size="18" class="l a">&gt; booting NIRANJAN_OS ...</text>
+<text x="40" y="140" fill="#ffffff" font-size="44" font-weight="bold" class="l b">NIRANJAN KUMAR</text>
+<text x="40" y="184" fill="#00d9ff" font-size="19" class="l c">[ok] vision module: AI Gym Trainer</text>
+<text x="40" y="218" fill="#ffd166" font-size="19" class="l d">[ok] language module: ATS Resume Scorer</text>
+<text x="40" y="252" fill="#c792ea" font-size="19" class="l e">[ok] retrieval module: LexAI-India</text>
+<text x="40" y="304" fill="#27c93f" font-size="18">&gt; always learning, always building<tspan class="cur">_</tspan></text>
+<g stroke="#00d9ff" stroke-width="5" stroke-linecap="round" fill="none">
+<circle cx="720" cy="93" r="22"/><path d="M720 115V215L690 290M720 215L750 290"/>
+<path class="arm" d="M720 135L665 165"/><path class="arm2" d="M720 135L775 165"/>
+</g>
+<rect class="scan" x="620" y="60" width="200" height="3" fill="#27c93f" opacity=".8"/>
+<text x="720" y="320" fill="#7f9bc4" font-size="14" text-anchor="middle">pose tracking...</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZDI5OGJjZi03NWNiLTQxMDktOGNhNC02NjUxZjg2MTQ3MGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCRONADAd2BPlj3ih+hWdRAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZTc0MTBmMS1jMzIxLTQ5NDYtOGVkNi1jNzlkZWU2MjhlNTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoLLRKdKDKUobyHtMPlZgyRwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnW67468DMvyyH/TMa+PueWFx/0j5tYDEVwtBaUHCX82kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBxrFiAfv1nVYmOeQIDAkUoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMJRwvHGJKJqt2/7AXFG0k/YckE471MEHe0+0arsIvTkZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQi3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRkMjk4YmNmLTc1Y2ItNDEwOS04Y2E0LTY2NTFmODYxNDcwYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNhNTJjZDAzLTczOGMtNDYzZi1iMmIzLWQ2YjcwYjUxODQ5Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCdbrvjrwMy/LIf9Mxr4+55YXH/SPm1gMRXC0FpQcJfzaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvzE8CTuX7c8rTGe9hksxPSSYR4CAIHaqFNRt+OBB7tOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggguPRZOXct4MJjFdARsSp2ZhhT6Nz/I62EsuY3KbVBx50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ2ITXcIjLP6+5F8dLFC6QEbiu+4qroz6e+sDwG1YCZXOBQDtCa9/4nw7WrkULd9n7t8RWtRa1+Ym0xb+Ir24ng=</c2pa:manifest></metadata></svg>
