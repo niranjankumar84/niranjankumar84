@@ -161,18 +161,24 @@ I believe technical skills are only one part of becoming a good engineer.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarniranjan84096@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjan-kumar84/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/this_is_niranjans/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjankumar84)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarniranjan84096@gmail.com)
+
+🌐 **Portfolio:** Coming soon
 
 **Open to learning, collaboration and exciting opportunities.**
 
-### 💡 "The best way to predict the future is to build it."
+### ⭐ "Learning, building, improving — one project at a time."
 
-⭐ Thanks for visiting my profile!
 
 </div>
 
