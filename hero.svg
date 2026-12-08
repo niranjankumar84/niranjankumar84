@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Consolas, Menlo, monospace">
+<style>
+.l{opacity:0;animation:show .1s forwards}
+.a{animation-delay:.4s}.b{animation-delay:1.4s}.c{animation-delay:2.4s}.d{animation-delay:3.4s}.e{animation-delay:4.4s}
+@keyframes show{to{opacity:1}}
+.scan{animation:scan 3s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translateY(220px)}}
+.arm{transform-origin:720px 135px;animation:lift 1.2s ease-in-out infinite alternate}
+.arm2{transform-origin:720px 135px;animation:lift2 1.2s ease-in-out infinite alternate}
+@keyframes lift{from{transform:rotate(-35deg)}to{transform:rotate(40deg)}}
+@keyframes lift2{from{transform:rotate(35deg)}to{transform:rotate(-40deg)}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{opacity:1}}
+</style>
+<rect width="900" height="340" rx="18" fill="#0b1426"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="40" y="82" fill="#7f9bc4" font-size="18" class="l a">&gt; booting NIRANJAN_OS ...</text>
+<text x="40" y="140" fill="#ffffff" font-size="44" font-weight="bold" class="l b">NIRANJAN KUMAR</text>
+<text x="40" y="184" fill="#00d9ff" font-size="19" class="l c">[ok] vision module: AI Gym Trainer</text>
+<text x="40" y="218" fill="#ffd166" font-size="19" class="l d">[ok] language module: ATS Resume Scorer</text>
+<text x="40" y="252" fill="#c792ea" font-size="19" class="l e">[ok] retrieval module: LexAI-India</text>
+<text x="40" y="304" fill="#27c93f" font-size="18">&gt; always learning, always building<tspan class="cur">_</tspan></text>
+<g stroke="#00d9ff" stroke-width="5" stroke-linecap="round" fill="none">
+<circle cx="720" cy="93" r="22"/><path d="M720 115V215L690 290M720 215L750 290"/>
+<path class="arm" d="M720 135L665 165"/><path class="arm2" d="M720 135L775 165"/>
+</g>
+<rect class="scan" x="620" y="60" width="200" height="3" fill="#27c93f" opacity=".8"/>
+<text x="720" y="320" fill="#7f9bc4" font-size="14" text-anchor="middle">pose tracking...</text>
+</svg>
