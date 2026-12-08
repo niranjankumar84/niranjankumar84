@@ -1,5 +1,3 @@
-
-
 # 👋 Hi, I'm Niranjan Kumar
 
 ### 💻 Software Engineer | AI-Driven Development
